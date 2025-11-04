@@ -1,0 +1,36 @@
+input{
+    border: none;
+}
+#submit{
+    padding: 5px;
+    background-color: darkcyan;
+    margin-left: 10px;
+    color: white;
+    border: none;
+}
+#display{
+    margin-top: 35px;
+    background-color: dodgerblue;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: black;
+    border-radius: 20px;
+}
+ul{
+    width: 100%;
+    align-items: center;
+    justify-content: space-around;
+    display: flex;
+    padding: 0;
+}
+li{
+    list-style-type: none;
+    align-items: center;
+}
+li span{
+    display: block;
+}
+span{
+    font-size: 40px;
+}
